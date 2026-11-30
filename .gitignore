@@ -1,0 +1,25 @@
+# Ambiente virtual e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Variáveis de ambiente e segredos locais
+.env
+
+# Rastreio local do MLflow
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Artefatos locais temporários exceto .pkl do modelo campeão
+*.pkl
+!models/model.pkl
+
+# .md's exceto README.md
+*.md
+!README.md
+
+# Ignora arquivos .pdf
+*.pdf
